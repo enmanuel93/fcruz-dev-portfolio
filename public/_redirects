@@ -1,0 +1,5 @@
+# Every route (/about, /projects, ...) is the same single page; React Router
+# picks the section. Real files are still served as they are. It lives here and
+# not in netlify.toml so it ships inside dist/ and also works when only that
+# folder is uploaded.
+/*  /index.html  200

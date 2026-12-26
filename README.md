@@ -134,7 +134,7 @@ npx vitest run -t "sends trimmed values"         # one test by name
 The site is deployed on [Netlify](https://www.netlify.com); [`netlify.toml`](netlify.toml) holds the build setup:
 
 - build command `npm run build`, published folder `dist/`, Node 24;
-- every route serves `index.html`, so `/about` or `/contact` work when opened directly or refreshed.
+- every route serves `index.html`, so `/about` or `/contact` work when opened directly or refreshed. This rule is in [`public/_redirects`](public/_redirects), which the build copies into `dist/`, so it also applies when only that folder is uploaded.
 
 To deploy your own copy: connect the repository in Netlify, add the three `VITE_EMAILJS_*` variables under **Site configuration → Environment variables**, and trigger a deploy. Each push to the main branch deploys again.
 
