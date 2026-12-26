@@ -1,4 +1,5 @@
 import type { ReactElement } from "react";
+import { PulsingDot } from "@/components/ui/PulsingDot";
 import { Tag } from "@/components/ui/Tag";
 import { getAnimationDelay } from "@/lib/animation";
 import { cn } from "@/lib/cn";
@@ -18,14 +19,19 @@ export const TimelineItem = ({ experience, index }: TimelineItemProps): ReactEle
       style={{ animationDelay: getAnimationDelay(index, ANIMATION_STEP_MS) }}
     >
       <div className="flex items-center gap-3 md:items-start md:pt-6">
-        {/* Filled for the job I'm still in, hollow for the ones that ended. */}
-        <span
-          className={cn(
-            "mt-0.5 size-2.5 shrink-0 rounded-full ring-4 ring-background",
-            experience.current ? "bg-accent" : "border-2 border-accent bg-background",
-          )}
-          aria-hidden="true"
-        />
+        {/* Blinking for the most recent job (listed first); otherwise filled
+            for a job I'm still in, hollow for the ones that ended. */}
+        {index === 0 ? (
+          <PulsingDot className="mt-0.5 ring-4 ring-background" />
+        ) : (
+          <span
+            className={cn(
+              "mt-0.5 size-2.5 shrink-0 rounded-full ring-4 ring-background",
+              experience.current ? "bg-accent" : "border-2 border-accent bg-background",
+            )}
+            aria-hidden="true"
+          />
+        )}
         <span className="text-sm font-medium tabular-nums text-foreground/85">
           {experience.period}
         </span>

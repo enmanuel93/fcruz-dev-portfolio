@@ -70,7 +70,7 @@ export interface Experience {
   company: string;
   description: string;
   technologies: readonly string[];
-  /** The current job gets a filled dot on the timeline; past ones a hollow one. */
+  /** The current job gets a filled dot on the timeline, past ones a hollow one; the first listed always blinks. */
   current: boolean;
 }
 

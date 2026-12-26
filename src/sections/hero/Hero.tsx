@@ -5,6 +5,7 @@ import { SocialLinks } from "@/components/ui/SocialLinks";
 import { CONTACT_HREF, PROJECTS_HREF } from "@/data/navigation";
 import { socialLinks } from "@/data/socials";
 import { useLocale } from "@/i18n/useLocale";
+import { FloatingDots } from "./FloatingDots";
 import { Portrait } from "./Portrait";
 
 export const Hero = (): ReactElement => {
@@ -12,6 +13,8 @@ export const Hero = (): ReactElement => {
 
   return (
     <section className="relative pb-20 pt-32 lg:pb-28 lg:pt-40">
+      <FloatingDots />
+
       <div className="container relative mx-auto grid items-center gap-16 px-6 lg:grid-cols-[1.1fr_0.9fr] lg:gap-12">
         <div>
           <span className="inline-flex items-center rounded-full border border-primary/40 bg-primary/10 px-3.5 py-1.5 text-sm font-medium text-accent animate-fade-in">

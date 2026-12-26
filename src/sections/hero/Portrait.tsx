@@ -1,4 +1,5 @@
 import type { ReactElement } from "react";
+import { PulsingDot } from "@/components/ui/PulsingDot";
 import { profileBase as profile } from "@/data/profile";
 import { useLocale } from "@/i18n/useLocale";
 
@@ -25,7 +26,7 @@ export const Portrait = (): ReactElement => {
       </div>
 
       <div className="panel absolute -bottom-6 right-2 flex items-center gap-3 rounded-2xl px-4 py-3 sm:-right-6 animate-float animation-delay-500">
-        <span className="size-2.5 rounded-full bg-success" aria-hidden="true" />
+        <PulsingDot className="size-3" />
         <div>
           <div className="text-xs text-muted-foreground">{portrait.availableForWork}</div>
           <div className="text-sm font-medium">{portrait.workTypes}</div>
