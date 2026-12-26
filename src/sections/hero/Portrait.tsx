@@ -17,14 +17,14 @@ export const Portrait = (): ReactElement => {
         />
       </div>
 
-      <div className="panel absolute -left-4 top-10 rounded-2xl px-4 py-3 sm:-left-8">
+      <div className="panel absolute -left-4 top-10 rounded-2xl px-4 py-3 sm:-left-8 animate-float">
         <div className="text-2xl font-bold tabular-nums text-accent">
           {profile.yearsOfExperience}
         </div>
         <div className="text-xs text-muted-foreground">{portrait.yearsOfExperience}</div>
       </div>
 
-      <div className="panel absolute -bottom-6 right-2 flex items-center gap-3 rounded-2xl px-4 py-3 sm:-right-6">
+      <div className="panel absolute -bottom-6 right-2 flex items-center gap-3 rounded-2xl px-4 py-3 sm:-right-6 animate-float animation-delay-500">
         <span className="size-2.5 rounded-full bg-success" aria-hidden="true" />
         <div>
           <div className="text-xs text-muted-foreground">{portrait.availableForWork}</div>

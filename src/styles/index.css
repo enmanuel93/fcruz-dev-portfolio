@@ -24,6 +24,7 @@
   --color-success: #3ddc84;
 
   --animate-fade-in: fade-in 0.5s ease-out both;
+  --animate-float: float 5s ease-in-out infinite;
 }
 
 @layer base {
@@ -96,6 +97,16 @@
     }
   }
 
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-8px);
+    }
+  }
+
   /* Hidden until useRevealOnScroll marks it visible; removing the animation
      and adding it back restarts it, so it replays each time it re-enters. */
   .animate-fade-in:not(.is-visible) {
@@ -117,6 +128,10 @@
 
   .animation-delay-400 {
     animation-delay: 400ms;
+  }
+
+  .animation-delay-500 {
+    animation-delay: 500ms;
   }
 
   /* Respect the OS "reduce motion" setting: no looping or entrance animations. */
